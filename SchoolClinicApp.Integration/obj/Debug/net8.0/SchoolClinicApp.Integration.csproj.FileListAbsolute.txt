@@ -1,0 +1,11 @@
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\bin\Debug\net8.0\SchoolClinicApp.Integration.deps.json
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\bin\Debug\net8.0\SchoolClinicApp.Integration.dll
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\bin\Debug\net8.0\SchoolClinicApp.Integration.pdb
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\obj\Debug\net8.0\SchoolClinicApp.Integration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\obj\Debug\net8.0\SchoolClinicApp.Integration.AssemblyInfoInputs.cache
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\obj\Debug\net8.0\SchoolClinicApp.Integration.AssemblyInfo.cs
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\obj\Debug\net8.0\SchoolClinicApp.Integration.csproj.CoreCompileInputs.cache
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\obj\Debug\net8.0\SchoolClinicApp.Integration.dll
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\obj\Debug\net8.0\refint\SchoolClinicApp.Integration.dll
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\obj\Debug\net8.0\SchoolClinicApp.Integration.pdb
+C:\Users\Aldrich Jason\OneDrive\Desktop\FinalProjectInteg\SchoolClinicApp.Integration\obj\Debug\net8.0\ref\SchoolClinicApp.Integration.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Wst/85LTsiXO04KGWHfN2gRyoYq8kpabSUcY9zYNzi0=",
+  "Source": "SchoolClinicApp.WebAPI",
+  "BasePath": "_content/SchoolClinicApp.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
